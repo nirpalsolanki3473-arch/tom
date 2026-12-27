@@ -189,7 +189,7 @@ These findings can help users understand historical agricultural price movements
 
 ## 8. Dashboard Preview
 
-![Tomato Market Price Analysis Dashboard](screenshots/dashboard.png)
+![Tomato Market Price Analysis](screenshots/dashboard.png)
 
 ## 9. Repository Structure
 
